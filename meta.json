@@ -1,17 +1,20 @@
 {
-  "day": "Day001",
-  "title": "Tool title",
-  "description": "One-line description for this tool.",
-  "genre": "productivity",
-  "theme": "NeoLab",
-  "story_summary": "A compact tool created to reduce one repetitive task in daily work.",
-  "tool_name": "Tool title",
-  "core_action": "transform",
-  "twist": "One clear differentiator",
-  "one_sentence": "One-sentence description",
+  "day": "Day006",
+  "title": "Tiny Prompt Play",
+  "description": "気分を選ぶと短いお題を3つ返す遊びツール。",
+  "genre": "fun",
+  "theme": "Paper",
+  "story_summary": "作業の合間に使える短時間の遊び体験を目指した。",
+  "tool_name": "Tiny Prompt Play",
+  "core_action": "generate",
+  "twist": "30秒で遊べるミニお題を即時に複数提案",
+  "one_sentence": "気分転換用の短いお題をすぐ作るライトな遊びツール。",
   "keywords": [
-    "template"
+    "fun",
+    "prompt",
+    "game",
+    "idea"
   ],
-  "repo_name": "ai-dev-day-001",
-  "pages_url": "https://USERNAME.github.io/ai-dev-day-001/"
+  "repo_name": "ai-dev-day-006",
+  "pages_url": "https://ryo909.github.io/ai-dev-day-006/"
 }
